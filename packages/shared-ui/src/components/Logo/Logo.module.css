@@ -1,0 +1,7 @@
+.heading {
+  color: var(--mantine-color-text);
+}
+
+.subheading {
+  color: var(--mantine-color-primary-6);
+}
